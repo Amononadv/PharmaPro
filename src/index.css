@@ -1,0 +1,13 @@
+@import "tailwindcss";
+@theme {
+  --color-brand: #007a6a;
+  --color-dk: #00281f;
+  --color-line: #e3e6ea;
+  --color-page: #f4f4f4;
+  --color-danger: #e0333f;
+  --font-sans: Inter, "Segoe UI", Tahoma, sans-serif;
+}
+@layer base {
+  body { @apply bg-page text-sm text-zinc-800; }
+  button { cursor: pointer; }
+}
